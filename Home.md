@@ -1,6 +1,7 @@
 # Bienvenue sur le wiki xPLFictif
 
 xPLFictif est un daemon/service xPL, fonctionnant sous Windows ou Linux, et qui permet de créer des capteurs fictif sur le réseau xPL. 
+
 xPLFictif peut créer tous types de capteurs gérés par la classe de messages xPL sensor.basic. On peut considérer ces capteurs comme des variables en programmation classique.
 
 Pour plus d'information sur le protocole xPL, consulter [Wikipédia](http://fr.wikipedia.org/wiki/XPL_(protocole)) ou le site du [projet xPL](http://xplproject.org.uk/).
